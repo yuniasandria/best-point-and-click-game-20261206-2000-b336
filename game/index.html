@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Midnight Noodle Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="The Midnight Noodle Cart — a point and click game"></canvas>
+  <div id="hud">
+    <div id="titlebar"><span id="gametitle">THE MIDNIGHT NOODLE CART</span><span id="scenename"></span></div>
+    <div id="dialogue" hidden><span id="speaker"></span><span id="line"></span></div>
+    <div id="toast" aria-live="polite"></div>
+    <div id="inventory" aria-label="Inventory"></div>
+    <div id="help">Click a glowing hotspot &middot; Tab cycles &middot; Enter uses &middot; 1&ndash;3 hold an object &middot; Esc closes</div>
+  </div>
+  <div id="selftest" hidden></div>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
